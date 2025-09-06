@@ -1,0 +1,15 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "server": "172.17.63.32",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "hrms",
+            "database": "hrms",
+            "username": "postgres",
+            "password": "postgres"
+        }
+    ],
+    "postman.settings.dotenv-detection-notification-visibility": false
+}
